@@ -1,0 +1,113 @@
+.contact-container {
+  padding: 30px 15px;
+  max-width: 1200px;
+}
+
+.contact-card, .services-card, .quick-actions-card {
+  height: 100%;
+  border-radius: 8px;
+}
+
+mat-card-header {
+  margin-bottom: 20px;
+}
+
+mat-card-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 10px 0;
+}
+
+.contact-item mat-icon {
+  color: #667eea;
+  font-size: 32px;
+  width: 32px;
+  height: 32px;
+}
+
+.contact-details h4 {
+  margin: 0 0 5px 0;
+  font-size: 16px;
+  color: #666;
+}
+
+.contact-details p {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.contact-details a {
+  color: #667eea;
+  text-decoration: none;
+}
+
+.contact-details a:hover {
+  text-decoration: underline;
+}
+
+.services-card mat-list-item {
+  margin: 10px 0;
+}
+
+.services-card mat-icon {
+  color: #4CAF50;
+}
+
+.action-buttons button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.emergency-card {
+  background: linear-gradient(135deg, #f44336 0%, #e91e63 100%);
+  color: white;
+  margin-top: 20px;
+}
+
+.emergency-icon {
+  font-size: 64px;
+  width: 64px;
+  height: 64px;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.emergency-card h3 {
+  margin: 10px 0;
+}
+
+.emergency-card .phone-number {
+  font-size: 36px;
+  font-weight: bold;
+  margin: 15px 0;
+}
+
+.emergency-card .phone-number a {
+  color: white;
+  text-decoration: none;
+}
+
+.emergency-card .phone-number a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .contact-container {
+    padding: 15px 10px;
+  }
+  
+  .emergency-card .phone-number {
+    font-size: 28px;
+  }
+}

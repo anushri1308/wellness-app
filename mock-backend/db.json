@@ -1,0 +1,120 @@
+{
+  "physical-health": [
+    {
+      "id": "3504",
+      "personalDetails": {
+        "fullName": "abc",
+        "age": 25,
+        "gender": "male",
+        "email": "anushri1308@gmail.com",
+        "phone": "9315096678",
+        "address": "15/326, NH7 Allahabad Road,Saman Naka, Huzur, Rewa",
+        "pinCode": "486001",
+        "city": "Rewa",
+        "state": "Madhya Pradesh"
+      },
+      "medicalHistory": {
+        "hasChronicIllness": false,
+        "chronicIllnesses": [],
+        "currentMedications": false,
+        "medicationsList": "",
+        "allergies": false,
+        "allergyDetails": "",
+        "previousSurgeries": false,
+        "surgeryDetails": ""
+      },
+      "physicalSymptoms": {
+        "experiencingPain": false,
+        "painLocation": "",
+        "painLevel": 0,
+        "symptomsList": [],
+        "symptomsDescription": "",
+        "symptomDuration": "1-2-weeks"
+      },
+      "lifestyle": {
+        "exerciseFrequency": "Never",
+        "dietType": "Non-Vegetarian",
+        "sleepHours": 4,
+        "smokingStatus": "Former Smoker",
+        "alcoholConsumption": "Rarely",
+        "stressLevel": 5
+      },
+      "vitalSigns": {
+        "height": 160,
+        "weight": 60,
+        "bloodPressure": "",
+        "heartRate": "",
+        "bodyTemperature": ""
+      },
+      "additionalInfo": {
+        "reasonForVisit": "regular checkup",
+        "urgencyLevel": "Routine",
+        "preferredContactTime": "afternoon",
+        "additionalNotes": ""
+      },
+      "success": true,
+      "message": "Your physical health assessment submitted successfully",
+      "assignedClinic": "Anushri Gupta Wellness Clinic - Physical",
+      "appointmentId": "PH-1768553886246"
+    },
+    {
+      "id": "dd86",
+      "personalDetails": {
+        "fullName": "abc",
+        "age": 25,
+        "gender": "male",
+        "email": "anushri1308@gmail.com",
+        "phone": "9315096678",
+        "address": "15/326, NH7 Allahabad Road,Saman Naka, Huzur, Rewa",
+        "pinCode": "486001",
+        "city": "Rewa",
+        "state": "Madhya Pradesh"
+      },
+      "medicalHistory": {
+        "hasChronicIllness": false,
+        "chronicIllnesses": [],
+        "currentMedications": false,
+        "medicationsList": "",
+        "allergies": false,
+        "allergyDetails": "",
+        "previousSurgeries": false,
+        "surgeryDetails": ""
+      },
+      "physicalSymptoms": {
+        "experiencingPain": false,
+        "painLocation": "",
+        "painLevel": 0,
+        "symptomsList": [],
+        "symptomsDescription": "",
+        "symptomDuration": "1-2-weeks"
+      },
+      "lifestyle": {
+        "exerciseFrequency": "Never",
+        "dietType": "Non-Vegetarian",
+        "sleepHours": 4,
+        "smokingStatus": "Former Smoker",
+        "alcoholConsumption": "Rarely",
+        "stressLevel": 5
+      },
+      "vitalSigns": {
+        "height": 160,
+        "weight": 60,
+        "bloodPressure": "",
+        "heartRate": "",
+        "bodyTemperature": ""
+      },
+      "additionalInfo": {
+        "reasonForVisit": "regular checkup",
+        "urgencyLevel": "Routine",
+        "preferredContactTime": "afternoon",
+        "additionalNotes": ""
+      },
+      "success": true,
+      "message": "Your physical health assessment submitted successfully",
+      "assignedClinic": "Anushri Gupta Wellness Clinic - Physical",
+      "appointmentId": "PH-1768553949932"
+    }
+  ],
+  "mental-health": [],
+  "send-notification": []
+}

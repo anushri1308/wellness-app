@@ -1,0 +1,116 @@
+<div class="location-container container fade-in">
+  <mat-card class="location-card">
+    <mat-card-header>
+      <mat-card-title>
+        <mat-icon>location_on</mat-icon>
+        Clinic Location
+      </mat-card-title>
+      <mat-card-subtitle>Find us on the map</mat-card-subtitle>
+    </mat-card-header>
+
+    <mat-card-content>
+      <!-- Clinic Details -->
+      <div class="clinic-details">
+        <div class="row">
+          <div class="col-md-6">
+            <div class="detail-item">
+              <mat-icon>business</mat-icon>
+              <div>
+                <h4>Clinic Name</h4>
+                <p>Anushri Gupta Wellness Clinic</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="detail-item">
+              <mat-icon>phone</mat-icon>
+              <div>
+                <h4>Contact Number</h4>
+                <p><a href="tel:9315096678">9315096678</a></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="detail-item">
+              <mat-icon>access_time</mat-icon>
+              <div>
+                <h4>Availability</h4>
+                <p>24/7 - Round the Clock</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="detail-item">
+              <mat-icon>place</mat-icon>
+              <div>
+                <h4>Address</h4>
+                <p>{{ clinicLocation?.address }}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <mat-divider class="my-4"></mat-divider>
+
+      <!-- Map Container -->
+      <div class="map-wrapper">
+        <div id="map" class="map-container"></div>
+
+        <div *ngIf="!mapLoaded" class="map-placeholder">
+          <mat-spinner></mat-spinner>
+          <p class="mt-3">Loading map...</p>
+        </div>
+      </div>
+
+
+      <!-- Map Actions -->
+      <div class="map-actions">
+        <button mat-raised-button color="primary" (click)="openInGoogleMaps()">
+          <mat-icon>open_in_new</mat-icon>
+          Open in Google Maps
+        </button>
+        <button mat-raised-button color="accent" (click)="getDirections()">
+          <mat-icon>directions</mat-icon>
+          Get Directions
+        </button>
+      </div>
+
+      <!-- Additional Information -->
+      <mat-card class="info-card mt-4">
+        <mat-card-content>
+          <h4><mat-icon class="align-middle">info</mat-icon> How to Reach Us</h4>
+          <mat-list>
+            <mat-list-item>
+              <mat-icon matListItemIcon>directions_car</mat-icon>
+              <div matListItemTitle>By Car: Parking available on premises</div>
+            </mat-list-item>
+            <mat-list-item>
+              <mat-icon matListItemIcon>directions_transit</mat-icon>
+              <div matListItemTitle>By Metro: Nearest metro station nearby</div>
+            </mat-list-item>
+            <mat-list-item>
+              <mat-icon matListItemIcon>directions_bus</mat-icon>
+              <div matListItemTitle>By Bus: Multiple bus routes available</div>
+            </mat-list-item>
+          </mat-list>
+        </mat-card-content>
+      </mat-card>
+    </mat-card-content>
+  </mat-card>
+
+  <!-- Contact CTA -->
+  <mat-card class="contact-cta-card mt-4">
+    <mat-card-content class="text-center">
+      <h3>Need Help Finding Us?</h3>
+      <p>Call us anytime for assistance</p>
+      <button mat-raised-button color="primary" routerLink="/contact">
+        <mat-icon>contact_phone</mat-icon>
+        Contact Us
+      </button>
+    </mat-card-content>
+  </mat-card>
+</div>

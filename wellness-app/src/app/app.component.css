@@ -1,0 +1,10 @@
+.main-content {
+  min-height: calc(100vh - 140px);
+  padding-top: 64px;
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    padding-top: 56px;
+  }
+}

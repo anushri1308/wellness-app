@@ -1,0 +1,103 @@
+<div class="home-container fade-in">
+  <!-- Hero Section -->
+  <section class="hero-section text-center py-5">
+    <div class="container">
+      <h1 class="display-4 mb-4">Welcome to Wellness Assessment Portal</h1>
+      <p class="lead mb-4">
+        Your journey to better health starts here. Complete comprehensive assessments 
+        and get connected with healthcare professionals instantly.
+      </p>
+      <div class="cta-buttons">
+        <button mat-raised-button color="primary" class="me-3 mb-2" routerLink="/physical-health">
+          <mat-icon>fitness_center</mat-icon>
+          Start Physical Assessment
+        </button>
+        <button mat-raised-button color="accent" class="mb-2" routerLink="/mental-health">
+          <mat-icon>psychology</mat-icon>
+          Start Mental Assessment
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services-section py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-5">Our Wellness Services</h2>
+      <div class="row">
+        <div class="col-md-6 col-lg-3 mb-4" *ngFor="let service of services">
+          <mat-card class="service-card card-hover h-100" (click)="navigateToAssessment(service.route)">
+            <mat-card-header>
+              <div class="service-icon" [style.background-color]="service.color">
+                <mat-icon>{{ service.icon }}</mat-icon>
+              </div>
+            </mat-card-header>
+            <mat-card-content>
+              <h3>{{ service.title }}</h3>
+              <p>{{ service.description }}</p>
+            </mat-card-content>
+            <mat-card-actions>
+              <button mat-button color="primary">Learn More</button>
+            </mat-card-actions>
+          </mat-card>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features-section py-5">
+    <div class="container">
+      <h2 class="text-center mb-5">Why Choose Us</h2>
+      <div class="row">
+        <div class="col-md-6 col-lg-3 mb-4" *ngFor="let feature of features">
+          <div class="feature-item text-center">
+            <div class="feature-icon-wrapper">
+              <mat-icon class="feature-icon">{{ feature.icon }}</mat-icon>
+            </div>
+            <h4 class="mt-3">{{ feature.title }}</h4>
+            <p>{{ feature.description }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Statistics Section -->
+  <section class="stats-section py-5 bg-primary text-white">
+    <div class="container">
+      <div class="row text-center">
+        <div class="col-md-3 mb-3">
+          <h2 class="display-4">24/7</h2>
+          <p>Available Support</p>
+        </div>
+        <div class="col-md-3 mb-3">
+          <h2 class="display-4">100%</h2>
+          <p>Confidential</p>
+        </div>
+        <div class="col-md-3 mb-3">
+          <h2 class="display-4">Fast</h2>
+          <p>Response Time</p>
+        </div>
+        <div class="col-md-3 mb-3">
+          <h2 class="display-4">Expert</h2>
+          <p>Consultations</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section py-5 text-center">
+    <div class="container">
+      <h2 class="mb-4">Ready to Start Your Wellness Journey?</h2>
+      <p class="lead mb-4">Take the first step towards better health today</p>
+      <button mat-raised-button color="primary" class="me-2" routerLink="/physical-health">
+        Physical Health Assessment
+      </button>
+      <button mat-raised-button color="accent" routerLink="/mental-health">
+        Mental Health Assessment
+      </button>
+    </div>
+  </section>
+</div>

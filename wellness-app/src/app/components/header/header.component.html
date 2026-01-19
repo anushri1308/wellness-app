@@ -1,0 +1,36 @@
+<mat-toolbar color="primary" class="header-toolbar">
+  <div class="container-fluid">
+    <div class="row w-100 align-items-center">
+      <div class="col-md-3">
+        <button mat-button routerLink="/home" class="logo-btn">
+          <mat-icon>favorite</mat-icon>
+          <span class="ms-2">Wellness Portal</span>
+        </button>
+      </div>
+      <div class="col-md-9">
+        <nav class="nav-menu">
+          <button mat-button routerLink="/home" routerLinkActive="active-link">
+            <mat-icon>home</mat-icon>
+            Home
+          </button>
+          <button mat-button routerLink="/physical-health" routerLinkActive="active-link">
+            <mat-icon>fitness_center</mat-icon>
+            Physical Health
+          </button>
+          <button mat-button routerLink="/mental-health" routerLinkActive="active-link">
+            <mat-icon>psychology</mat-icon>
+            Mental Health
+          </button>
+          <button mat-button routerLink="/location" routerLinkActive="active-link">
+            <mat-icon>location_on</mat-icon>
+            Location
+          </button>
+          <button mat-button routerLink="/contact" routerLinkActive="active-link">
+            <mat-icon>contact_mail</mat-icon>
+            Contact
+          </button>
+        </nav>
+      </div>
+    </div>
+  </div>
+</mat-toolbar>

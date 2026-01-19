@@ -1,0 +1,40 @@
+.header-toolbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.logo-btn {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.nav-menu {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.nav-menu button {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.active-link {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+@media (max-width: 768px) {
+  .nav-menu {
+    flex-wrap: wrap;
+  }
+  
+  .nav-menu button {
+    font-size: 12px;
+    padding: 4px 8px;
+  }
+}

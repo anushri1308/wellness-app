@@ -1,0 +1,133 @@
+<div class="contact-container container fade-in">
+  <div class="row">
+    <!-- Contact Information Card -->
+    <div class="col-md-6 mb-4">
+      <mat-card class="contact-card card-hover">
+        <mat-card-header>
+          <mat-card-title>
+            <mat-icon color="primary">contact_mail</mat-icon>
+            Contact Information
+          </mat-card-title>
+        </mat-card-header>
+        <mat-card-content>
+          <div class="contact-item">
+            <mat-icon>person</mat-icon>
+            <div class="contact-details">
+              <h4>Owner</h4>
+              <p>{{ ownerDetails.name }}</p>
+            </div>
+          </div>
+
+          <mat-divider class="my-3"></mat-divider>
+
+          <div class="contact-item">
+            <mat-icon>phone</mat-icon>
+            <div class="contact-details">
+              <h4>Phone Number</h4>
+              <p><a href="tel:{{ ownerDetails.phone }}">{{ ownerDetails.phone }}</a></p>
+            </div>
+          </div>
+
+          <mat-divider class="my-3"></mat-divider>
+
+          <div class="contact-item">
+            <mat-icon>email</mat-icon>
+            <div class="contact-details">
+              <h4>Email</h4>
+              <p><a href="mailto:{{ ownerDetails.email }}">{{ ownerDetails.email }}</a></p>
+            </div>
+          </div>
+
+          <mat-divider class="my-3"></mat-divider>
+
+          <div class="contact-item">
+            <mat-icon>access_time</mat-icon>
+            <div class="contact-details">
+              <h4>Availability</h4>
+              <p>{{ ownerDetails.availability }}</p>
+            </div>
+          </div>
+
+          <mat-divider class="my-3"></mat-divider>
+
+          <div class="contact-item">
+            <mat-icon>location_on</mat-icon>
+            <div class="contact-details">
+              <h4>Address</h4>
+              <p>{{ ownerDetails.address }}</p>
+            </div>
+          </div>
+        </mat-card-content>
+        <mat-card-actions>
+          <button mat-raised-button color="primary" routerLink="/location">
+            <mat-icon>map</mat-icon>
+            View on Map
+          </button>
+        </mat-card-actions>
+      </mat-card>
+    </div>
+
+    <!-- Services Card -->
+    <div class="col-md-6 mb-4">
+      <mat-card class="services-card card-hover">
+        <mat-card-header>
+          <mat-card-title>
+            <mat-icon color="primary">health_and_safety</mat-icon>
+            Our Services
+          </mat-card-title>
+        </mat-card-header>
+        <mat-card-content>
+          <mat-list>
+            <mat-list-item *ngFor="let service of services">
+              <mat-icon matListItemIcon>check_circle</mat-icon>
+              <div matListItemTitle>{{ service }}</div>
+            </mat-list-item>
+          </mat-list>
+        </mat-card-content>
+      </mat-card>
+
+      <!-- Quick Actions Card -->
+      <mat-card class="quick-actions-card mt-4 card-hover">
+        <mat-card-header>
+          <mat-card-title>
+            <mat-icon color="primary">touch_app</mat-icon>
+            Quick Actions
+          </mat-card-title>
+        </mat-card-header>
+        <mat-card-content>
+          <div class="action-buttons">
+            <button mat-raised-button color="primary" class="w-100 mb-2" routerLink="/physical-health">
+              <mat-icon>fitness_center</mat-icon>
+              Physical Health Assessment
+            </button>
+            <button mat-raised-button color="accent" class="w-100 mb-2" routerLink="/mental-health">
+              <mat-icon>psychology</mat-icon>
+              Mental Health Assessment
+            </button>
+            <button mat-stroked-button class="w-100" routerLink="/location">
+              <mat-icon>location_on</mat-icon>
+              Clinic Location
+            </button>
+          </div>
+        </mat-card-content>
+      </mat-card>
+    </div>
+  </div>
+
+  <!-- Emergency Contact Banner -->
+  <div class="row">
+    <div class="col-12">
+      <mat-card class="emergency-card">
+        <mat-card-content class="text-center">
+          <mat-icon class="emergency-icon">emergency</mat-icon>
+          <h3>24/7 Emergency Support Available</h3>
+          <p>For urgent consultations, call us immediately at:</p>
+          <h2 class="phone-number">
+            <a href="tel:9315096678">9315096678</a>
+          </h2>
+          <p class="text-muted"><small>Available round the clock for your wellness needs</small></p>
+        </mat-card-content>
+      </mat-card>
+    </div>
+  </div>
+</div>

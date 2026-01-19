@@ -1,0 +1,27 @@
+.footer {
+  margin-top: 50px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.footer h5 {
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.footer p {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.footer ul li {
+  margin-bottom: 8px;
+}
+
+.footer ul li a:hover {
+  text-decoration: underline !important;
+}
+
+mat-icon {
+  vertical-align: middle;
+}
